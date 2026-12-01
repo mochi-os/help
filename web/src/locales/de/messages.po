@@ -16,7 +16,7 @@ msgstr ""
 #. js-lingui-explicit-id
 #: ../../../lib/web/src/lib/error-normalizer.ts
 msgid "Please check your internet connection and try again."
-msgstr "Bitte überprüfe deine Internetverbindung und versuche es erneut."
+msgstr "Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut."
 
 #: ../../../lib/web/src/components/entity/entity-comment-thread.tsx
 msgid "(edited)"
@@ -38,7 +38,7 @@ msgstr "(Kein Titel)"
 
 #: ../../../lib/web/src/components/member-list.tsx
 msgid "(you)"
-msgstr "(du)"
+msgstr "(Sie)"
 
 #: ../../../lib/web/src/components/entity/entity-board-container.tsx
 #: ../../../lib/web/src/components/entity/entity-board-container.tsx
@@ -176,7 +176,7 @@ msgstr "Hinzufügen"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Add a bit more detail."
-msgstr "Füge noch ein paar Details hinzu."
+msgstr "Fügen Sie noch ein paar Details hinzu."
 
 #: ../../../lib/web/src/components/entity/entity-comment-list.tsx
 msgid "Add a comment"
@@ -316,7 +316,7 @@ msgstr "Möchten Sie sich wirklich abmelden? Sie müssen sich erneut anmelden, u
 
 #: ../../../lib/web/src/components/game/game-end-dialogs.tsx
 msgid "Are you sure you want to resign?"
-msgstr "Möchtest du wirklich aufgeben?"
+msgstr "Möchten Sie wirklich aufgeben?"
 
 #: ../../../lib/web/src/components/game/game-end-dialogs.tsx
 msgid "Are you sure you want to resign? {opponentName} will win the game."
@@ -333,7 +333,7 @@ msgstr "Frage stellen"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Ask the community on the Mochi users mailing list. Be specific about what you've tried so far."
-msgstr "Frage die Community auf der Mailingliste der Mochi-Nutzer. Beschreibe konkret, was du bisher versucht hast."
+msgstr "Fragen Sie die Community auf der Mailingliste der Mochi-Nutzer. Beschreiben Sie konkret, was Sie bisher versucht haben."
 
 #: ../../../lib/web/src/components/timezone-select.tsx
 msgid "At sea"
@@ -873,7 +873,7 @@ msgstr "Absteigend"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Describe what went wrong. The Mochi development team will see it on the Mochi development project."
-msgstr "Beschreibe, was schiefgelaufen ist. Das Mochi-Entwicklungsteam sieht den Bericht im Mochi-Entwicklungsprojekt."
+msgstr "Beschreiben Sie, was schiefgelaufen ist. Das Mochi-Entwicklungsteam sieht den Bericht im Mochi-Entwicklungsprojekt."
 
 #: ../../../lib/web/src/components/ui/create-entity-dialog.tsx
 msgid "Description"
@@ -1208,7 +1208,7 @@ msgstr "Zum Forum"
 
 #: src/features/help/index.tsx
 msgid "Got an idea? Open a feature request on the Mochi development project."
-msgstr "Hast du eine Idee? Stelle eine Feature-Anfrage im Mochi-Entwicklungsprojekt."
+msgstr "Haben Sie eine Idee? Stellen Sie eine Feature-Anfrage im Mochi-Entwicklungsprojekt."
 
 #: ../../../lib/web/src/features/access/access-dialog.tsx
 msgid "Group"
@@ -1286,7 +1286,7 @@ msgstr "Interessen"
 #: src/features/help/contribute-dialog.tsx
 #: src/features/help/index.tsx
 msgid "Introduce yourself"
-msgstr "Stelle dich vor"
+msgstr "Stellen Sie sich vor"
 
 #: ../../../lib/web/src/components/entity/entity-field-editor.tsx
 msgid "Invalid date"
@@ -1748,14 +1748,14 @@ msgstr "Personen"
 #: ../../../lib/web/src/features/errors/route-error.tsx
 #: ../../../lib/web/src/lib/api-response-interceptors.ts
 msgid "Please check your internet connection and try again."
-msgstr "Bitte überprüfe deine Internetverbindung und versuche es erneut."
+msgstr "Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut."
 
 #: ../../../lib/web/src/features/errors/general-error.tsx
 #: src/features/help/contribute-dialog.tsx
 #: src/features/help/contribute-dialog.tsx
 #: src/features/help/contribute-dialog.tsx
 msgid "Please try again."
-msgstr "Bitte versuche es erneut."
+msgstr "Bitte versuchen Sie es erneut."
 
 #: ../../../lib/web/src/features/errors/general-error.tsx
 msgid "Please wait a moment and try again."
@@ -1842,7 +1842,7 @@ msgstr "Verbindung wird wiederhergestellt ({retries}) …"
 
 #: ../../../lib/web/src/lib/shell-errors.ts
 msgid "Recording failed. Please try again."
-msgstr "Aufnahme fehlgeschlagen. Bitte versuche es erneut."
+msgstr "Aufnahme fehlgeschlagen. Bitte versuchen Sie es erneut."
 
 #: ../../../lib/web/src/lib/shell-errors.ts
 msgid "Recording produced no audio"
@@ -2038,7 +2038,7 @@ msgstr "Speichern"
 
 #: src/features/help/index.tsx
 msgid "Say hello on the Mochi users mailing list and tell everyone a little about yourself."
-msgstr "Sag Hallo auf der Mochi-Nutzer-Mailingliste und erzähle allen ein wenig über dich."
+msgstr "Sagen Sie Hallo auf der Mochi-Nutzer-Mailingliste und erzählen Sie allen ein wenig über sich."
 
 #: ../../../lib/web/src/components/entity/entity-view-options-bar.tsx
 #: ../../../lib/web/src/components/entity/entity-view-options-bar.tsx
@@ -2240,7 +2240,7 @@ msgstr "Beginnen Sie die Diskussion mit dem ersten Kommentar."
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Steps to reproduce, what you expected, and what actually happened. Include your browser and device if relevant."
-msgstr "Schritte zur Reproduktion, was du erwartet hast und was tatsächlich passiert ist. Gib deinen Browser und dein Gerät an, falls relevant."
+msgstr "Schritte zur Reproduktion, was Sie erwartet haben und was tatsächlich passiert ist. Geben Sie Ihren Browser und Ihr Gerät an, falls relevant."
 
 #: ../../../lib/web/src/components/entity/entity-object-detail-panel.tsx
 #: ../../../lib/web/src/components/entity/entity-object-detail-panel.tsx
@@ -2249,7 +2249,7 @@ msgstr "Nicht mehr beobachten"
 
 #: src/features/help/index.tsx
 msgid "Stuck on something? Ask the community on the Mochi users mailing list."
-msgstr "Kommst du nicht weiter? Frag die Community auf der Mochi-Nutzer-Mailingliste."
+msgstr "Kommen Sie nicht weiter? Fragen Sie die Community auf der Mochi-Nutzer-Mailingliste."
 
 #: ../../../lib/web/src/features/access/access-list.tsx
 msgid "Subject"
@@ -2320,11 +2320,11 @@ msgstr "Tags"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Taking you there now."
-msgstr "Du wirst jetzt dorthin geleitet."
+msgstr "Sie werden jetzt dorthin geleitet."
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Tell the Mochi development team what you'd like Mochi to do."
-msgstr "Sag dem Mochi-Entwicklungsteam, was Mochi können soll."
+msgstr "Sagen Sie dem Mochi-Entwicklungsteam, was Mochi können soll."
 
 #: ../../../lib/web/src/components/calendar/status.ts
 msgctxt "event status"
@@ -2347,12 +2347,12 @@ msgstr "Dieser Code ist falsch oder abgelaufen."
 
 #: ../../../lib/web/src/hooks/use-attachment-error.ts
 msgid "That could not be sent. The files may be too large, or your connection failed. Try smaller files."
-msgstr "Das konnte nicht gesendet werden. Die Dateien sind möglicherweise zu groß, oder deine Verbindung ist fehlgeschlagen. Versuche kleinere Dateien."
+msgstr "Das konnte nicht gesendet werden. Die Dateien sind möglicherweise zu groß, oder Ihre Verbindung ist fehlgeschlagen. Versuchen Sie kleinere Dateien."
 
 #: ../../../lib/web/src/hooks/use-attachment-error.ts
 #: ../../../lib/web/src/lib/handle-server-error.ts
 msgid "That was too large to upload. Remove or shrink files and try again."
-msgstr "Das war zu groß zum Hochladen. Entferne oder verkleinere Dateien und versuche es erneut."
+msgstr "Das war zu groß zum Hochladen. Entfernen oder verkleinern Sie Dateien und versuchen Sie es erneut."
 
 #: ../../../lib/web/src/lib/shell-errors.ts
 msgid "The camera is already in use"
@@ -2609,7 +2609,7 @@ msgstr "Mittwoch"
 
 #: src/features/help/index.tsx
 msgid "Welcome to Mochi. Here's how to get started."
-msgstr "Willkommen bei Mochi. So legst du los."
+msgstr "Willkommen bei Mochi. So legen Sie los."
 
 #: src/features/help/contribute-dialog.tsx
 msgid "What happened"
@@ -2617,7 +2617,7 @@ msgstr "Was ist passiert"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "What have you tried, what did you expect, where are you stuck?"
-msgstr "Was hast du versucht, was hast du erwartet, wo hängst du fest?"
+msgstr "Was haben Sie versucht, was haben Sie erwartet, wo hängen Sie fest?"
 
 #: src/features/help/contribute-dialog.tsx
 msgid "What would it do, who is it for, why does it matter?"
@@ -2641,21 +2641,21 @@ msgstr "Ihr Konto wurde von {source} hierher verschoben. Bis Sie es dort lösche
 
 #: ../../../lib/web/src/components/comment-composer.tsx
 msgid "Your attachments will be lost."
-msgstr "Deine Anhänge gehen verloren."
+msgstr "Ihre Anhänge gehen verloren."
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Your introduction has been submitted and will appear after moderation."
-msgstr "Deine Vorstellung wurde gesendet und erscheint nach der Moderation."
+msgstr "Ihre Vorstellung wurde gesendet und erscheint nach der Moderation."
 
 #: src/features/help/contribute-dialog.tsx
 msgid "Your question has been submitted and will appear after moderation."
-msgstr "Deine Frage wurde gesendet und erscheint nach der Moderation."
+msgstr "Ihre Frage wurde gesendet und erscheint nach der Moderation."
 
 #: ../../../lib/web/src/components/comment-composer.tsx
 msgid "Your text and attachments will be lost."
-msgstr "Dein Text und deine Anhänge gehen verloren."
+msgstr "Ihr Text und Ihre Anhänge gehen verloren."
 
 #: ../../../lib/web/src/components/comment-composer.tsx
 #: src/features/help/contribute-dialog.tsx
 msgid "Your text will be lost."
-msgstr "Dein Text geht verloren."
+msgstr "Ihr Text geht verloren."
