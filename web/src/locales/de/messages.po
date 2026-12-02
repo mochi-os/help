@@ -2232,7 +2232,7 @@ msgstr "Nebeneinander"
 
 #: src/features/help/index.tsx
 msgid "Spotted something broken? File a bug ticket on the Mochi development project."
-msgstr "Etwas funktioniert nicht? Reiche ein Bug-Ticket im Mochi-Entwicklungsprojekt ein."
+msgstr "Etwas funktioniert nicht? Reichen Sie ein Bug-Ticket im Mochi-Entwicklungsprojekt ein."
 
 #: ../../../lib/web/src/components/entity/entity-comment-list.tsx
 msgid "Start the discussion by adding the first comment."
