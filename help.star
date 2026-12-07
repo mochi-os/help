@@ -9,6 +9,14 @@
 USERS_FORUM = "126YM4PAEioT47rkAionhLKowZw6kWugijf9AAF6jFtxwRbo1Mo"
 DEV_PROJECT = "1KEog9eeM2F4VFkz76FCSgKo8nf7ENyoX3aRjUKzL9wfDsDRSE"
 
+# development(name, default) -> value: what a test sets for name on a
+# development server (mochi.development.value: "destinations/forum" for
+# USERS_FORUM, "destinations/project" for DEV_PROJECT), so a flow can send
+# submissions to a forum and a project of its own without rewriting this file;
+# default everywhere else, and on a core from before it.
+def development(name, default):
+	return mochi.development.value(name, default) if hasattr(mochi, "development") else default
+
 # The development project's ticket class; its `category` field takes `bug` or
 # `feature`.
 DEV_TICKET_CLASS = "ticket"
@@ -208,8 +216,8 @@ def action_contribute(a):
 	return {"data": {"redirect": redirect}}
 
 def _target_for_kind(kind):
-	users_forum = USERS_FORUM
-	dev_project = DEV_PROJECT
+	users_forum = development("destinations/forum", USERS_FORUM)
+	dev_project = development("destinations/project", DEV_PROJECT)
 	if kind in ("intro", "question"):
 		if not users_forum:
 			return None
