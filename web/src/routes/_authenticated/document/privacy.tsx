@@ -4,7 +4,7 @@
 // Mochi Application Interface Exception - see license.txt and license-exception.md.
 import { createFileRoute, useNavigate } from '@tanstack/react-router'
 import { useLingui } from '@lingui/react/macro'
-import { DocumentPage } from '@mochi/web'
+import { DocumentPage, documentQuery } from '@mochi/web'
 
 function PrivacyPage() {
   const navigate = useNavigate()
@@ -18,5 +18,10 @@ function PrivacyPage() {
 }
 
 export const Route = createFileRoute('/_authenticated/document/privacy')({
+  // The document, asked for beside the route's code rather than once the page
+  // has mounted. Not awaited: the page's query joins it.
+  loader: ({ context }) => {
+    void context.queryClient.prefetchQuery(documentQuery('privacy'))
+  },
   component: PrivacyPage,
 })
