@@ -8,6 +8,7 @@
 	"version": "1.64",
 	"label": "app.name",
 	"paths": ["help"],
+	"require": {"version": {"minimum": "2.0.26"}},
 
 	"architecture": {"engine": "starlark", "version": 4},
 	"execute": ["help.star"],
