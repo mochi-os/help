@@ -80,7 +80,7 @@ export function Help() {
                 key={card.kind}
                 type='button'
                 onClick={() => handleCardClick(card.kind)}
-                className='text-left'
+                className='text-start'
               >
                 <Card className='hover:border-primary/40 hover:bg-hover h-full p-6 transition-all duration-200'>
                   <div className='bg-primary/10 text-primary mb-3 flex h-10 w-10 items-center justify-center rounded-lg'>

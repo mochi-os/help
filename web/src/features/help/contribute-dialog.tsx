@@ -366,7 +366,7 @@ export function ContributeDialog({
                 </Button>
                 {redirectUrl && (
                   <Button onClick={() => shellNavigateExternal(redirectUrl)}>
-                    <ArrowRight className='size-4' />
+                    <ArrowRight className='size-4 rtl:rotate-180' />
                     <Trans>Go to forum</Trans>
                   </Button>
                 )}
